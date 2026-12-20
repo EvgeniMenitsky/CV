@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Yauheni Mianitski" />
+    <meta name="robots" content="index, follow" />
+    <title>Yauheni Mianitski — Full Stack QA Engineer</title>
+    <meta
+      id="meta-description"
+      name="description"
+      content="Full Stack QA Engineer with 10+ years of experience across manual QA, test automation and QA leadership. Based in Vitebsk, Belarus."
+    />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f1e9" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b0f0d" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="canonical" href="%SITE_URL%/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yauheni Mianitski — CV" />
+    <meta property="og:url" id="og-url" content="%SITE_URL%/" />
+    <meta property="og:title" id="og-title" content="Yauheni Mianitski — Full Stack QA Engineer" />
+    <meta
+      property="og:description"
+      id="og-description"
+      content="Full Stack QA Engineer with 10+ years of experience across manual QA, test automation and QA leadership. Based in Vitebsk, Belarus."
+    />
+    <meta property="og:image" content="%SITE_URL%/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" id="og-image-alt" content="Yauheni Mianitski — Full Stack QA Engineer" />
+    <meta property="og:locale" id="og-locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" id="twitter-title" content="Yauheni Mianitski — Full Stack QA Engineer" />
+    <meta
+      name="twitter:description"
+      id="twitter-description"
+      content="Full Stack QA Engineer with 10+ years of experience across manual QA, test automation and QA leadership. Based in Vitebsk, Belarus."
+    />
+    <meta name="twitter:image" content="%SITE_URL%/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      id="twitter-image-alt"
+      content="Yauheni Mianitski — Full Stack QA Engineer"
+    />
+
+    <script>
+      (function () {
+        try {
+          var storedTheme = localStorage.getItem('ym-cv-theme');
+          var theme =
+            storedTheme === 'light' || storedTheme === 'dark'
+              ? storedTheme
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.style.colorScheme = theme;
+        } catch (error) {
+          // localStorage can be unavailable in private mode; the light theme is a safe fallback.
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Yauheni Mianitski",
+        "jobTitle": "Full Stack QA Engineer",
+        "email": "evgeni.menitsky@gmail.com",
+        "telephone": "+375 29 215-31-19",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Vitebsk",
+          "addressCountry": "BY"
+        },
+        "sameAs": ["https://www.linkedin.com/in/evgeni-menitsky"],
+        "knowsLanguage": ["en", "ru"],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Polotsk State University"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Itransition"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width: 42rem; margin: 0 auto; padding: 4rem 1.5rem; font-family: Arial, sans-serif; line-height: 1.6">
+        <h1 style="margin: 0 0 1rem; font-size: 2rem">Yauheni Mianitski — Full Stack QA Engineer</h1>
+        <p>This CV uses JavaScript to switch between English and Russian and to remember your theme preference. Please enable JavaScript, or write to <a href="mailto:evgeni.menitsky@gmail.com">evgeni.menitsky@gmail.com</a>.</p>
+        <p lang="ru">Для переключения языков и темы необходимы JavaScript. Включите их, пожалуйста, или напишите на <a href="mailto:evgeni.menitsky@gmail.com">evgeni.menitsky@gmail.com</a>.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

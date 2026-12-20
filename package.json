@@ -1,0 +1,30 @@
+{
+  "name": "yauheni-mianitski-cv",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node scripts/check-node.mjs && vite",
+    "build": "node scripts/check-node.mjs && tsc -b && vite build",
+    "preview": "node scripts/check-node.mjs && vite preview",
+    "typecheck": "node scripts/check-node.mjs && tsc -b"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^5.3.2",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^6.1.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.2"
+  }
+}
